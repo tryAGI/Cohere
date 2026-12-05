@@ -40,7 +40,7 @@ namespace Cohere
         /// </summary>
         /// <param name="xClientName"></param>
         /// <param name="model">
-        /// The identifier of the model to use, eg `rerank-v3.5`.
+        /// The identifier of one of the available [Rerank models](https://docs.cohere.com/docs/rerank).
         /// </param>
         /// <param name="query">
         /// The search query

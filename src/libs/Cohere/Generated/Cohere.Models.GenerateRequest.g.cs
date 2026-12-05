@@ -19,7 +19,7 @@ namespace Cohere
         public string? Prompt { get; set; }
 
         /// <summary>
-        /// The identifier of the model to generate with. Currently available models are `command` (default), `command-nightly` (experimental), `command-light`, and `command-light-nightly` (experimental).<br/>
+        /// The identifier of the model to generate with. See the available [Cohere models](https://docs.cohere.com/docs/models).<br/>
         /// Smaller, "light" models are faster, while larger models will perform better. [Custom models](https://docs.cohere.com/docs/training-custom-models) can also be supplied with their full ID.<br/>
         /// Included only in requests
         /// </summary>
@@ -171,7 +171,7 @@ namespace Cohere
         /// Example: Please explain to me how LLMs work
         /// </param>
         /// <param name="model">
-        /// The identifier of the model to generate with. Currently available models are `command` (default), `command-nightly` (experimental), `command-light`, and `command-light-nightly` (experimental).<br/>
+        /// The identifier of the model to generate with. See the available [Cohere models](https://docs.cohere.com/docs/models).<br/>
         /// Smaller, "light" models are faster, while larger models will perform better. [Custom models](https://docs.cohere.com/docs/training-custom-models) can also be supplied with their full ID.<br/>
         /// Included only in requests
         /// </param>
