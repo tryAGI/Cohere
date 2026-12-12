@@ -9,7 +9,7 @@ namespace Cohere
     public sealed partial class AudioTranscriptionsCreateRequest
     {
         /// <summary>
-        /// ID of the model to use.
+        /// ID of one of the available [Cohere Transcribe models](https://docs.cohere.com/docs/transcribe).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -52,7 +52,7 @@ namespace Cohere
         /// Initializes a new instance of the <see cref="AudioTranscriptionsCreateRequest" /> class.
         /// </summary>
         /// <param name="model">
-        /// ID of the model to use.
+        /// ID of one of the available [Cohere Transcribe models](https://docs.cohere.com/docs/transcribe).
         /// </param>
         /// <param name="language">
         /// The language of the input audio, supplied in [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) format.
