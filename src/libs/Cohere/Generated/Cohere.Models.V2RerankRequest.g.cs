@@ -9,7 +9,7 @@ namespace Cohere
     public sealed partial class V2RerankRequest
     {
         /// <summary>
-        /// The identifier of the model to use, eg `rerank-v5.0-pro`.
+        /// The identifier of one of the available [Rerank models](https://docs.cohere.com/docs/rerank).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -45,7 +45,7 @@ namespace Cohere
         public int? MaxTokensPerDoc { get; set; }
 
         /// <summary>
-        /// When enabled, the API response will include the relevant spans of each document that contributed to its rank. This feature is only supported for Rerank v5 and newer models.
+        /// When enabled, the API response will include the relevant spans of each document that contributed to its rank. This feature is only supported for [Rerank v5](https://docs.cohere.com/docs/rerank) and newer models.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("relevant_spans")]
         public global::Cohere.RerankRelevantSpans? RelevantSpans { get; set; }
@@ -67,7 +67,7 @@ namespace Cohere
         /// Initializes a new instance of the <see cref="V2RerankRequest" /> class.
         /// </summary>
         /// <param name="model">
-        /// The identifier of the model to use, eg `rerank-v5.0-pro`.
+        /// The identifier of one of the available [Rerank models](https://docs.cohere.com/docs/rerank).
         /// </param>
         /// <param name="query">
         /// The search query
@@ -85,7 +85,7 @@ namespace Cohere
         /// Defaults to `4096`. Long documents will be automatically truncated to the specified number of tokens.
         /// </param>
         /// <param name="relevantSpans">
-        /// When enabled, the API response will include the relevant spans of each document that contributed to its rank. This feature is only supported for Rerank v5 and newer models.
+        /// When enabled, the API response will include the relevant spans of each document that contributed to its rank. This feature is only supported for [Rerank v5](https://docs.cohere.com/docs/rerank) and newer models.
         /// </param>
         /// <param name="priority">
         /// Controls how early the request is handled. Lower numbers indicate higher priority (default: 0, the highest). When the system is under load, higher-priority requests are processed first and are the least likely to be dropped.<br/>
