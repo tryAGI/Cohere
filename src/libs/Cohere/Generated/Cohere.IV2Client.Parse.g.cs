@@ -55,7 +55,7 @@ namespace Cohere
         /// </summary>
         /// <param name="xClientName"></param>
         /// <param name="model">
-        /// The name of a compatible Cohere parse model.
+        /// The name of a compatible [Cohere Parse model](https://docs.cohere.com/docs/parse).
         /// </param>
         /// <param name="document">
         /// Document to parse. Currently only `image_url` documents are supported.
