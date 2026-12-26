@@ -9,7 +9,7 @@ namespace Cohere
     public sealed partial class RerankRequest
     {
         /// <summary>
-        /// The identifier of the model to use, eg `rerank-v3.5`.
+        /// The identifier of one of the available [Rerank models](https://docs.cohere.com/docs/rerank).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
         public string? Model { get; set; }
@@ -77,7 +77,7 @@ namespace Cohere
         /// We recommend a maximum of 1,000 documents for optimal endpoint performance.
         /// </param>
         /// <param name="model">
-        /// The identifier of the model to use, eg `rerank-v3.5`.
+        /// The identifier of one of the available [Rerank models](https://docs.cohere.com/docs/rerank).
         /// </param>
         /// <param name="topN">
         /// The number of most relevant documents or indices to return, defaults to the length of the documents
