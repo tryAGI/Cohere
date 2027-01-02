@@ -34,7 +34,7 @@ namespace Cohere
         public global::Cohere.SummarizeRequestFormat? Format { get; set; }
 
         /// <summary>
-        /// The identifier of the model to generate the summary with. Currently available models are `command` (default), `command-nightly` (experimental), `command-light`, and `command-light-nightly` (experimental). Smaller, "light" models are faster, while larger models will perform better.<br/>
+        /// The identifier of the model to generate the summary with. See the available [Cohere models](https://docs.cohere.com/docs/models). Smaller, "light" models are faster, while larger models will perform better.<br/>
         /// Included only in requests
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
@@ -88,7 +88,7 @@ namespace Cohere
         /// Included only in requests
         /// </param>
         /// <param name="model">
-        /// The identifier of the model to generate the summary with. Currently available models are `command` (default), `command-nightly` (experimental), `command-light`, and `command-light-nightly` (experimental). Smaller, "light" models are faster, while larger models will perform better.<br/>
+        /// The identifier of the model to generate the summary with. See the available [Cohere models](https://docs.cohere.com/docs/models). Smaller, "light" models are faster, while larger models will perform better.<br/>
         /// Included only in requests
         /// </param>
         /// <param name="extractiveness">

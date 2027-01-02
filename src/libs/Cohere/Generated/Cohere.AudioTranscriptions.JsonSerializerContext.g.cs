@@ -15,23 +15,38 @@ namespace Cohere
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat), TypeInfoPropertyName = "AudioTranscriptionsCreateRequestResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie), TypeInfoPropertyName = "AudioTranscriptionsCreateRequestTimestampGranularitie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode), TypeInfoPropertyName = "AudioTranscriptionsCreateRequestTranscriptMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.NotFoundErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.UnauthorizedErrorBody13))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.BadRequestErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.UnauthorizedErrorBody14))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.UnprocessableEntityErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.GatewayTimeoutErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.ForbiddenErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.InternalServerErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.ServiceUnavailableErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.NotImplementedErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.TooManyRequestsErrorBody7))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.InvalidTokenErrorBody7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.NotFoundErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.UnauthorizedErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.BadRequestErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.UnprocessableEntityErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.GatewayTimeoutErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.ForbiddenErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.InternalServerErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.ServiceUnavailableErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.NotImplementedErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.TooManyRequestsErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.InvalidTokenErrorBody))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.OneOf<global::Cohere.AudioTranscriptionsCreateVerboseResponse, global::Cohere.AudioTranscriptionsCreateJsonResponse>), TypeInfoPropertyName = "OneOfAudioTranscriptionsCreateVerboseResponseAudioTranscriptionsCreateJsonResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateVerboseResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Cohere.AudioTranscriptionWord>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionWord))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateJsonResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat?), TypeInfoPropertyName = "NullableAudioTranscriptionsCreateRequestResponseFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie?), TypeInfoPropertyName = "NullableAudioTranscriptionsCreateRequestTimestampGranularitie2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode?), TypeInfoPropertyName = "NullableAudioTranscriptionsCreateRequestTranscriptMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Cohere.OneOf<global::Cohere.AudioTranscriptionsCreateVerboseResponse, global::Cohere.AudioTranscriptionsCreateJsonResponse>?), TypeInfoPropertyName = "NullableOneOfAudioTranscriptionsCreateVerboseResponseAudioTranscriptionsCreateJsonResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Cohere.AudioTranscriptionWord>))]
     internal sealed partial class AudioTranscriptionsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -79,7 +94,9 @@ namespace Cohere
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Cohere.JsonConverters.OneOfJsonConverter<global::Cohere.AudioTranscriptionsCreateVerboseResponse, global::Cohere.AudioTranscriptionsCreateJsonResponse>());
             options.Converters.Add(new global::Cohere.JsonConverters.UnixTimestampJsonConverter());
+            options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
 
         private static global::System.Text.Json.JsonSerializerOptions CreateDefaultOptions()
@@ -92,6 +109,62 @@ namespace Cohere
             AddConverters(options);
 
             return options;
+        }
+
+
+        private sealed class LazyEnumJsonConverterFactory : global::System.Text.Json.Serialization.JsonConverterFactory
+        {
+            public override bool CanConvert(global::System.Type typeToConvert)
+            {
+                return
+                    typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat)
+
+                    || typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat?)
+
+                    || typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie)
+
+                    || typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie?)
+
+                    || typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode)
+
+                    || typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode?);
+            }
+
+            public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
+                global::System.Type typeToConvert,
+                global::System.Text.Json.JsonSerializerOptions options)
+            {
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestResponseFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestResponseFormat?))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestResponseFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestTimestampGranularitieJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTimestampGranularitie?))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestTimestampGranularitieNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestTranscriptModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Cohere.AudioTranscriptionsCreateRequestTranscriptMode?))
+                {
+                    return new global::Cohere.JsonConverters.AudioTranscriptionsCreateRequestTranscriptModeNullableJsonConverter();
+                }
+                throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
+            }
         }
 
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver

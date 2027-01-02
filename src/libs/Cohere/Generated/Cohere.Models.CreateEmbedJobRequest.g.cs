@@ -9,12 +9,7 @@ namespace Cohere
     public sealed partial class CreateEmbedJobRequest
     {
         /// <summary>
-        /// ID of the embedding model.<br/>
-        /// Available models and corresponding embedding dimensions:<br/>
-        /// - `embed-english-v3.0` : 1024<br/>
-        /// - `embed-multilingual-v3.0` : 1024<br/>
-        /// - `embed-english-light-v3.0` : 384<br/>
-        /// - `embed-multilingual-light-v3.0` : 384
+        /// ID of one of the available [Embedding models](https://docs.cohere.com/docs/cohere-embed).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -76,12 +71,7 @@ namespace Cohere
         /// Initializes a new instance of the <see cref="CreateEmbedJobRequest" /> class.
         /// </summary>
         /// <param name="model">
-        /// ID of the embedding model.<br/>
-        /// Available models and corresponding embedding dimensions:<br/>
-        /// - `embed-english-v3.0` : 1024<br/>
-        /// - `embed-multilingual-v3.0` : 1024<br/>
-        /// - `embed-english-light-v3.0` : 384<br/>
-        /// - `embed-multilingual-light-v3.0` : 384
+        /// ID of one of the available [Embedding models](https://docs.cohere.com/docs/cohere-embed).
         /// </param>
         /// <param name="datasetId">
         /// ID of a [Dataset](https://docs.cohere.com/docs/datasets). The Dataset must be of type `embed-input` and must have a validation status `Validated`

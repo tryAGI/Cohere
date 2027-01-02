@@ -58,7 +58,7 @@ namespace Cohere
         public int? MaxTokens { get; set; }
 
         /// <summary>
-        /// The number of dimensions of the output embedding. This is only available for `embed-v4` and newer models.<br/>
+        /// The number of dimensions of the output embedding. This is only available for [`embed-v4`](https://docs.cohere.com/docs/cohere-embed) and newer models.<br/>
         /// For supported dimensions, please refer to the [Embed models](https://docs.cohere.com/docs/cohere-embed) page.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("output_dimension")]
@@ -135,7 +135,7 @@ namespace Cohere
         /// The maximum number of tokens to embed per input. If the input text is longer than this, it will be truncated according to the `truncate` parameter.
         /// </param>
         /// <param name="outputDimension">
-        /// The number of dimensions of the output embedding. This is only available for `embed-v4` and newer models.<br/>
+        /// The number of dimensions of the output embedding. This is only available for [`embed-v4`](https://docs.cohere.com/docs/cohere-embed) and newer models.<br/>
         /// For supported dimensions, please refer to the [Embed models](https://docs.cohere.com/docs/cohere-embed) page.
         /// </param>
         /// <param name="embeddingTypes">

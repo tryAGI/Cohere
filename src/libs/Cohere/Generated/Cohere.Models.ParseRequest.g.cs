@@ -9,7 +9,7 @@ namespace Cohere
     public sealed partial class ParseRequest
     {
         /// <summary>
-        /// The name of a compatible Cohere parse model.
+        /// The name of a compatible [Cohere Parse model](https://docs.cohere.com/docs/parse).
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("model")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -45,7 +45,7 @@ namespace Cohere
         /// Initializes a new instance of the <see cref="ParseRequest" /> class.
         /// </summary>
         /// <param name="model">
-        /// The name of a compatible Cohere parse model.
+        /// The name of a compatible [Cohere Parse model](https://docs.cohere.com/docs/parse).
         /// </param>
         /// <param name="document">
         /// Document to parse. Currently only `image_url` documents are supported.
